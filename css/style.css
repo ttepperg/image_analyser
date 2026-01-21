@@ -1,0 +1,47 @@
+
+span.report {
+  padding-right: 20px;
+}
+
+span#number {
+  color: red;
+}
+
+span.feedback {
+  visibility: hidden;
+  color: orange;
+}
+
+button {
+  margin: 5px;
+  padding: 5px;
+}
+
+button#reset{
+  display: block;
+}
+
+/* div.image {
+  border: 1px solid red;
+} */
+
+img {
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+/* Adapted from: https://codedamn.com/news/html/how-to-create-flashing-blinking-text-using-html */
+#blink-text{
+  animation-name: blink;
+  width:280px;
+  animation-duration:2s;
+  animation-timing-function:ease-in;
+  animation-iteration-count:Infinite;
+  }
+
+@keyframes blink {
+  0%{color:red;}
+  50%{color:white;}
+  100%{color:red;
+  }

@@ -1,0 +1,7 @@
+// .atom-live-server.json
+// options in order of preference are: firefox, google chrome, safari
+{
+	"browser": "google chrome"
+//	"browser": "firefox"
+//	"browser": "safari"
+}

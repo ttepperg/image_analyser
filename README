@@ -1,0 +1,37 @@
+Hints to create a function that recursively walks a folder hierarchy (directory tree). Ultimately, the goal is the create an app that recursively searches for file images in a folder tree, and selects those with names matching some patters specified by user. More specifically, the idea is for the user to specify some parameters values that identify the images by name, e.g. in a CSV table with Image Name | Parameter values (also loaded by user) and the app should load those images only and allow the user to display them one by one.
+
+
+TO DO:
+
+- Bundle code as Mac OS X app? See: https://neutralino.js.org/
+- Add option to specify search substring(s) instead of loading a list
+- Add list search field
+- Add option to save image to disk
+- Add a reset list button
+- Sort image list ?
+- Delegate all heavy computation to workers
+- Add image analysis -> DONE; added image-js, now learn to use it!
+  - https://image-js.github.io/image-js/
+  - https://www.npmjs.com/package/image-js
+
+
+References (just a few out of the MANY I used):
+
+A BIG thank-you to Stackoverflow!
+
+- https://developer.mozilla.org/en-US/docs/Web/API/File_System_API
+
+- https://developer.chrome.com/docs/capabilities/web-apis/file-handling
+
+*-https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system
+
+*-https://web.dev/articles/origin-private-file-system
+
+*- https://stackoverflow.com/questions/26412056/filesystem-api-recursively-listing-files-from-directory-drag-and-drop
+
+*- https://stackoverflow.com/questions/64283711/how-to-recursively-read-local-files-and-directories-in-web-browser-using-file-sy
+
+This one contains a GitHub link to a very useful example:
+**- https://stackoverflow.com/questions/66040320/access-all-files-within-a-given-folder-the-file-system-access-api
+
+*- https://stackoverflow.com/questions/64960309/how-to-use-browser-file-system-api-to-create-an-img

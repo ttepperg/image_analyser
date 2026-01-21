@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<!-- prevent browser from caching (may slow down things a lot) -->
+		<meta http-equiv="Cache-Control" content="no-cache" />
+		<meta http-equiv="Pragma" content="no-cache" />
+		<meta http-equiv="Expires" content="0" />
+		<meta charset='utf-8'>
+		<meta name='description' content='GUI File System Walk'>
+		<meta name='keywords' content='HTML, CSS, JavaScript'>
+		<meta name='author' content='Thorsten Tepper-Garcia'>
+		<title>Image Visu/An-alyser (IVA)</title>
+		<!-- MathJax: to typeset nice maths in HTML -->
+		<!-- <script id="MathJax-polyfill" src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script> -->
+		<!-- <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script> -->
+		<!-- Insert other scripts above this line  -->
+		<script type='module' src='./modules/main.js'></script>
+		<script src='./js/d3-dsv.v2.min.js'></script>
+		<!-- <script src="https://www.lactame.com/lib/image-js/0.35.5/image-js.min.js"></script> -->
+		<script src='./js/image-js-v0355.min.js'></script>
+		<link rel='stylesheet' href='./css/style.css' />
+		<!-- Insert other styles below this line -->
+		<!-- <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css'> -->
+	</head>
+	<body>
+		<div class='main-container'>
+			<div class='content'>
+			</div>
+			<div class='feedback' >
+				<span class='feedback' id='blink-text'>Scanning for images ...</span>
+			</div>
+			<div class='report'>
+					<span class='report'>Image count:</span><span class='report' id='number'>--</span>
+			</div>
+			<div class='menu'>
+				<!-- image list -->
+				<form action='#'>
+					<label for'image-list'>
+						Image List:
+					</label>
+					<select id='image-list' name='all-images'>
+					</select>
+				</form>
+			</div>
+			<div class='image'>
+				<!-- image display -->
+			</div>
+		</div>
+		<!-- Test image-js -->
+		<!-- <div>
+			<img id="color" src="../images/rainbow.jpeg" />
+			<img id="result" />
+
+			<script>
+				async function process() {
+					let image = await IJS.Image.load(document.getElementById('color').src);
+					let grey = image.grey()
+						.resize({ width: 200 }) // resize the image, forcing a width of 200 pixels. The height is computed automatically to preserve the aspect ratio.
+    				.rotate(30); // rotate the image clockwise by 30 degrees.;
+					document.getElementById('result').src = grey.toDataURL();
+				};
+				process();
+			</script>
+		</div> -->
+	</body>
+</html>
